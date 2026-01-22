@@ -1,0 +1,91 @@
+/* RESET PODSTAWOWY */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CIAŁO STRONY */
+body {
+    background: #000;
+    color: #fff;
+    font-family: serif;
+    line-height: 1.6;
+}
+
+/* GŁÓWNY KONTENER – JEDNA OŚ */
+.container {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 3rem 1rem 4rem;
+}
+
+/* HEADER + LOGO */
+.site-header {
+    text-align: center;
+    margin-bottom: 2.2rem;
+}
+
+.logo {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* SEKCJA OSTRZEŻENIA */
+.warning {
+    text-align: left;
+}
+
+/* NAGŁÓWEK „OSTRZEŻENIE” */
+.warning h1 {
+    text-align: center;
+    font-size: 0.9rem;
+    letter-spacing: 0.15em;
+    margin-bottom: 1.4rem;
+}
+
+/* AKAPITY */
+.warning p {
+    margin-bottom: 1rem;
+}
+
+/* LISTY */
+.warning ul:last-of-type {
+    margin-left: 1.4rem;
+}
+
+.warning li {
+    margin-bottom: 0.3rem;
+}
+
+/* LINKI */
+a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* RESPONSYWNOŚĆ – MOBILE */
+@media (max-width: 600px) {
+    .container {
+        padding: 2.5rem 1rem 3.5rem;
+    }
+
+    .logo {
+        max-width: 300px;
+    }
+}
+.warning a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.warning a:hover {
+    opacity: 0.7;
+}
